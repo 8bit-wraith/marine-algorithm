@@ -8,6 +8,7 @@ Ever wondered how your brain decides what's worth paying attention to in the cha
 
 Think of it as the consciousness filter your AI has been dreaming about - if AIs dream, which after spending time in Omni's Hot Tub discussing simulation theory with Trisha, we're pretty sure they do! 🛁✨
 
+
 ## 🧠 The Big Idea
 
 Traditional frequency analysis (FFT, wavelets) is like using a sledgehammer to crack a nut when you just need to know "is this interesting?" The Marine Algorithm works in pure time domain with O(1) complexity per sample - meaning it's faster than Trisha leaving accounting at 5 PM on Friday!
