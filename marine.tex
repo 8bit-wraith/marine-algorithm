@@ -1,19 +1,38 @@
-\documentclass[11pt]{article}
-\usepackage{times}
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath,amssymb,amsfonts}
 \usepackage{graphicx}
 \usepackage{hyperref}
+\usepackage[margin=1in]{geometry}
 
 \title{The Marine Algorithm: A Universal Salience Primitive for Multimodal Attention}
 
 \author{
   Christopher Michael Chenoweth \\
+  8b-is Research \\
   \texttt{cchenoweth@ieee.org}
 }
 
-\date{\today}
+\date{}
 
 \begin{document}
 \maketitle
+
+\vspace{1cm}
+\begin{center}
+\textit{\large Dedication}
+\end{center}
+
+\begin{quotation}
+\noindent This work is dedicated to the United States Marines, whose unwavering vigilance and dedication to freedom inspired the naming of this algorithm. Like the Marines who stand watch at the gates of liberty, detecting threats before they materialize, this algorithm serves as a tireless sentinel at the boundaries of perception. Their motto ``Semper Fidelis'' --- Always Faithful --- embodies the constant, reliable attention that both human defenders and computational systems must maintain in an ever-changing world.
+
+\noindent To all Marines past, present, and future: your service in defending the principles of freedom and human dignity stands as the ultimate example of focused attention and rapid response. This small contribution to science honors your larger contribution to humanity.
+
+\begin{center}
+\textit{Semper Fi}
+\end{center}
+\end{quotation}
+\vspace{1cm}
 
 \begin{abstract}
 We propose the \emph{Marine Algorithm}, a universal, modality-agnostic salience detector based on peak tracking and jitter analysis. The algorithm operates entirely in the time domain, efficiently distinguishing structured signals from noise through simple peak, jitter, and harmonic checks. Combined with adaptive attention controls via clipping thresholds and grid tick rates, the Marine Algorithm functions as a universal gatekeeper for sensor inputs. It is computationally trivial (O(1) per sample), parallelizable, and broadly applicable across audio, vision, haptics, and abstract signals. We argue this constitutes a biologically plausible primitive for real-time attention allocation, suitable as a pre-filter for more complex spectral or neural analysis.
@@ -67,25 +86,36 @@ The Marine Algorithm:
 \section{Conclusion}
 We propose the Marine Algorithm as a universal, efficient salience primitive for multimodal systems. By combining peak detection, jitter filtering, and adaptive clip/tick controls, the algorithm provides a general mechanism for attention allocation across sensor domains.
 
-\section*{Acknowledgements}
+\section*{Acknowledgments}
 Conceptual and technical insights were explored collaboratively with AI systems including Claude (Anthropic AI), GPT-5 (OpenAI AI Collaborator), and Aye (VosH.AI Research Partner). In this work, AI collaborators are referred to collectively with the pronoun \emph{Aye}. The human author takes full responsibility for the manuscript.
 
+\bibliographystyle{plain}
 \begin{thebibliography}{9}
 
 \bibitem{rabiner1977}
 L.~Rabiner.
-\newblock Techniques for Pitch Detection.
-\newblock \emph{IEEE Transactions on Acoustics, Speech, and Signal Processing}, 1977.
+\newblock On the use of autocorrelation analysis for pitch detection.
+\newblock \emph{IEEE Transactions on Acoustics, Speech, and Signal Processing}, 25(1):24--33, 1977.
 
 \bibitem{lyon2017}
 R.~Lyon.
-\newblock \emph{Human and Machine Hearing}.
+\newblock \emph{Human and Machine Hearing: Extracting Meaning from Sound}.
 \newblock Cambridge University Press, 2017.
 
 \bibitem{wu2015}
-Z.~Wu et al.
-\newblock Voice Activity Detection: A Deep Learning Approach.
-\newblock \emph{IEEE Transactions on Audio, Speech, and Language Processing}, 2015.
+Z.~Wu, T.~Sainath, E.~Variani, E.~McDermott, and B.~Ramabhadran.
+\newblock Multichannel signal processing with deep neural networks for automatic speech recognition.
+\newblock \emph{IEEE/ACM Transactions on Audio, Speech, and Language Processing}, 25(5):965--979, 2017.
+
+\bibitem{bregman1990}
+A.~S.~Bregman.
+\newblock \emph{Auditory Scene Analysis: The Perceptual Organization of Sound}.
+\newblock MIT Press, 1990.
+
+\bibitem{itti1998}
+L.~Itti and C.~Koch.
+\newblock A model of saliency-based visual attention for rapid scene analysis.
+\newblock \emph{IEEE Transactions on Pattern Analysis and Machine Intelligence}, 20(11):1254--1259, 1998.
 
 \end{thebibliography}
 
